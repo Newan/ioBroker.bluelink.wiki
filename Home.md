@@ -14,13 +14,13 @@ Bei aufklappen des Baumes finden wir in dem control Objkt weitere Einstellungen
 
 diese steuern das Abfrageverhältniss.
 
-**batteryControlState12V **- hier wird das zuvor eingestellte Option zur schutz der Batterie eingestellt . unter 65% (oder das was eingestellt wurde) wird nicht das Fahrzeug abgefragt,sondern die Daten werden vom Server geholt
+**batteryControlState12V** - hier wird das zuvor eingestellte Option zur schutz der Batterie eingestellt . unter 65% (oder das was eingestellt wurde) wird nicht das Fahrzeug abgefragt,sondern die Daten werden vom Server geholt
 
-**force_update **- hier wird gesteuert von wo der Adapter die Daten holt. bei _true _vom Fahrzeug bei _false _vom Server. Dieser Datenpunkt nimmt einfluss auf das zuvor eingestellte Abfrageinterwall
+**force_update** - hier wird gesteuert von wo der Adapter die Daten holt. bei _true _vom Fahrzeug bei _false _vom Server. Dieser Datenpunkt nimmt einfluss auf das zuvor eingestellte Abfrageinterwall
 
 man kann auch manuell das Abholen der Daten triggern 
-**force_refresh_from_car **    - Daten werden vom Fahrzeug geholt 
-**force_refresh_from_server **- Daten werden vom Server geholt
+**force_refresh_from_car**     - Daten werden vom Fahrzeug geholt 
+**force_refresh_from_server**  - Daten werden vom Server geholt
 
 
 mit **force_login** kann man den manuellen Login erzwingen, sollte der Server mal wieder nicht da sein und der Adapter sich nicht mit diesen zur Laufzeit automatisch verbinden will.

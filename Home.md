@@ -22,6 +22,9 @@ man kann auch manuell das Abholen der Daten triggern
 **force_refresh_from_car **    - Daten werden vom Fahrzeug geholt 
 **force_refresh_from_server **- Daten werden vom Server geholt
 
+
+mit **force_login** kann man den manuellen Login erzwingen, sollte der Server mal wieder nicht da sein und der Adapter sich nicht mit diesen zur Laufzeit automatisch verbinden will.
+
 Achtung !! 
 wird zu oft der force_refresh_from_car gedrückt besteht gefahr, dass die 12V Batterie tiefentladen wird
 
